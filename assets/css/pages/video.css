@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Tiro+Bangla&display=swap');
+    
+    * {
+      font-family:'Poppins';
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #fafafa;
+      font-family: 'Tiro Bangla', 'Poppins';
+    }
+
+    .py-5 {
+      padding-top: 3rem !important;
+      padding-bottom: 3rem !important;
+    }
+
+    .gallery-section {
+      background: #fff;
+      border-radius: 10px;
+    }
+
+    .gallery-title {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #333;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 1.5rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-in-out;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-item.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .gallery-item iframe {
+      width: 100%;
+      height: 180px;
+      border: none;
+      border-radius: 10px 10px 0 0;
+      display: block;
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .gallery-item:hover iframe {
+      transform: scale(1.05);
+    }
+
+    .video-title {
+      background: rgba(40, 55, 75, 0.85);
+      font-family: 'Tiro Bangla';
+      color: #fff;
+      font-weight: 400;
+      font-size: 1.1rem;
+      padding: 10px 15px;
+      border-radius: 0 0 10px 10px;
+      text-align: center;
+      user-select: none;
+      transition: background-color 0.3s ease;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gallery-item:hover .video-title {
+      background: rgba(30, 40, 55, 0.95);
+    }
+
+    .video-pagination {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .pagination-buttons {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .page-button {
+      min-width: 2.25rem;
+      height: 2.25rem;
+      padding: 0 0.65rem;
+      border: 0;
+      border-radius: 4px;
+      background: transparent;
+      color: #111827;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .page-button:hover:not(:disabled),
+    .page-button.active {
+      background: #d81b0c;
+      color: #fff;
+    }
+
+    .page-button:disabled {
+      cursor: not-allowed;
+      opacity: 0.4;
+    }
+
+    .pagination-summary {
+      margin: 0;
+      color: #111827;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 768px) {
+      .gallery-item iframe {
+        height: 150px;
+      }
+
+      .video-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .pagination-summary {
+        white-space: normal;
+      }
+    }
+
+        /* ================= ANIMATIONS ================= */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-in-out;
+}
+
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* reponsive issues */
+@media (max-width: 425px) {
+  .form-section{
+    font-size: 90%;
+  }
+}

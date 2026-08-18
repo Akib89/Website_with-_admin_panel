@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Patients Stories</title>
+
+  <link rel="shortcut icon" href="./assets/src/img/DMD_care_bd_Logo.webp" type="image/x-icon">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./assets/css/pages/all_patient_stories.css">
+
+  <!-- Load jQuery first -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Optional Header (loaded dynamically if needed) -->
+  <div id="header-container"></div>
+
+  <section class="container patient-section">
+    <h2 class="patient-title">Patient History</h2>
+    <div class="container">
+      <div class="row g-4" id="patientList">
+        <!-- Cards injected dynamically from JS -->
+      </div>
+      <nav id="patientPagination" class="patient-pagination d-none" aria-label="Patient stories pages">
+        <div id="patientPageButtons" class="patient-page-buttons"></div>
+        <p id="patientPageSummary" class="patient-page-summary"></p>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Optional Footer -->
+  <div id="footer-container"></div>
+
+  <!-- link js for header & footer -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- custom js -->
+  <script src="./assets/js/pages/all_patient_stories.js"></script>
+
+</body>
+</html>
